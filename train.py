@@ -76,7 +76,7 @@ def train_scam_detector():
 
     print("\n[4/5] Training Classifiers...", flush=True)
     
-    # Train Logistic Regression
+    # Train Logistic
     lr = LogisticRegression(C=2.0, max_iter=500, random_state=42, solver="lbfgs")
     lr.fit(X_train_vec, y_train)
 
