@@ -79,7 +79,7 @@ def train_scam_detector():
     lr = LogisticRegression(C=2.0, max_iter=500, random_state=42, solver="lbfgs")
     lr.fit(X_train_vec, y_train)
 
-    # Train Naive Bayes
+    # Train 
     nb = MultinomialNB(alpha=0.1)
     nb.fit(X_train_vec, y_train)
 
