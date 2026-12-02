@@ -81,7 +81,6 @@ def train_scam_detector():
     nb = MultinomialNB(alpha=0.1)
     nb.fit(X_train_vec, y_train)
 
-    # Soft Voting 
     ensemble = VotingClassifier(
         estimators=[
             ("lr", lr),
