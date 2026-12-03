@@ -91,7 +91,7 @@ def train_scam_detector():
     )
     ensemble.fit(X_train_vec, y_train)
 
-    # 5. Model Evaluation
+    # 5.
     print("\n[5/5] Evaluating Best Model (Ensemble)...", flush=True)
     y_pred = ensemble.predict(X_test_vec)
     y_pred_proba = ensemble.predict_proba(X_test_vec)[:, 1]
