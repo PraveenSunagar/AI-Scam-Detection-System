@@ -115,7 +115,6 @@ def train_scam_detector():
     top_scam_indices = np.argsort(lr.coef_[0])[-25:][::-1]
     top_scam_keywords = feature_names[top_scam_indices].tolist()
 
-    # Save 
     print(f"\n[*] Saving model artifacts to '{MODEL_DIR}'...", flush=True)
     joblib.dump(ensemble, MODEL_PATH)
     joblib.dump(vectorizer, VECTORIZER_PATH)
