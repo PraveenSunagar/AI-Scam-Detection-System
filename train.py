@@ -109,8 +109,7 @@ def train_scam_detector():
     print(f"  - Confusion Matrix (TN, FP / FN, TP):", flush=True)
     print(f"    {cm[0]}", flush=True)
     print(f"    {cm[1]}", flush=True)
-
-    # Top TF-IDF 
+    
     feature_names = np.array(vectorizer.get_feature_names_out())
     top_scam_indices = np.argsort(lr.coef_[0])[-25:][::-1]
     top_scam_keywords = feature_names[top_scam_indices].tolist()
