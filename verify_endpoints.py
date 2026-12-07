@@ -54,7 +54,6 @@ def verify_all():
         assert r_health.status_code == 200
         assert r_health.json()["status"] == "healthy"
 
-        # 5. API
         payload_scam = {
             "text": "Dear customer, your SBI bank account has been blocked due to incomplete KYC. Update KYC immediately at http://sbi-kyc-verify.xyz/login",
             "sender": "+1 (800) 555-0199",
