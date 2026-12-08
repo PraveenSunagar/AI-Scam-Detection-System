@@ -66,7 +66,6 @@ def verify_all():
         assert scam_data["is_scam"] is True
         assert scam_data["risk_level"] == "High Risk Scam"
 
-        # 6. API 
         payload_ham = {
             "text": "Hey Alex! Are we still meeting for lunch at 12:30 PM at the Italian bistro near downtown?",
             "sender": "Alex",
