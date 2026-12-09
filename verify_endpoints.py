@@ -78,7 +78,7 @@ def verify_all():
         assert ham_data["is_scam"] is False
         assert ham_data["risk_level"] == "Safe"
 
-        # 7. API Batch Detect
+        # 7. API 
         batch_payload = {
             "messages": [
                 "Your Wells Fargo debit card is locked. Call +1-800-555-0199",
