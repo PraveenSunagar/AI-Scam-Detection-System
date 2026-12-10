@@ -104,7 +104,6 @@ def verify_all():
         print(f"[+] GET /api/stats -> Status: {r_stats.status_code} | Accuracy: {stats_data['metrics']['accuracy'] * 100}% | Samples: {stats_data['total_samples']}")
         assert r_stats.status_code == 200
 
-        # 10. s
         r_docs = client.get("/docs")
         print(f"[+] GET /docs -> Status: {r_docs.status_code} (Interactive OpenAPI UI)")
         assert r_docs.status_code == 200
