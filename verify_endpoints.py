@@ -98,7 +98,7 @@ def verify_all():
         assert r_samples.status_code == 200
         assert len(samples_data["samples"]) >= 8
 
-        # 9. API Stats
+        # 9. 
         r_stats = client.get("/api/stats")
         stats_data = r_stats.json()
         print(f"[+] GET /api/stats -> Status: {r_stats.status_code} | Accuracy: {stats_data['metrics']['accuracy'] * 100}% | Samples: {stats_data['total_samples']}")
