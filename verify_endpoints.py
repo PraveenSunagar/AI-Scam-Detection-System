@@ -91,7 +91,6 @@ def verify_all():
         assert r_batch.status_code == 200
         assert batch_data["scam_count"] == 2
 
-        # 8. API 
         r_samples = client.get("/api/sample-scams")
         samples_data = r_samples.json()
         print(f"[+] GET /api/sample-scams -> Status: {r_samples.status_code} | Samples Count: {len(samples_data.get('samples', []))}")
