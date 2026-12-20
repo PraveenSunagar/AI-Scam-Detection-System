@@ -9,7 +9,7 @@ import html
 from typing import Dict, List, Any, Tuple
 
 
-# Common English stopwords (compact set to avoid external NLTK download issues)
+# Common English stopwords 
 STOPWORDS = {
     "a", "about", "above", "after", "again", "against", "all", "am", "an", "and",
     "any", "are", "aren't", "as", "at", "be", "because", "been", "before", "being",
