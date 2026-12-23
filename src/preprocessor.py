@@ -30,7 +30,7 @@ STOPWORDS = {
     "you're", "you've", "your", "yours", "yourself", "yourselves"
 }
 
-# Specific scam triggers and weighted categories
+# Specific scam 
 TRIGGER_PATTERNS = {
     "urgency": [
         r"\b(urgent|immediately|act now|hurry|instant|limited time|last chance|within \d+ (hours?|mins?|minutes?|days?))\b",
