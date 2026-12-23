@@ -29,8 +29,7 @@ STOPWORDS = {
     "why", "why's", "with", "won't", "would", "wouldn't", "you", "you'd", "you'll",
     "you're", "you've", "your", "yours", "yourself", "yourselves"
 }
-
-# Specific scam 
+ 
 TRIGGER_PATTERNS = {
     "urgency": [
         r"\b(urgent|immediately|act now|hurry|instant|limited time|last chance|within \d+ (hours?|mins?|minutes?|days?))\b",
