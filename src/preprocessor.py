@@ -115,7 +115,7 @@ class TextPreprocessor:
         if not text or not isinstance(text, str):
             return ""
 
-        # Unescape HTML
+        # Unescape
         cleaned = html.unescape(text)
 
         # Replace URLs, emails, and phones with standard semantic tokens
