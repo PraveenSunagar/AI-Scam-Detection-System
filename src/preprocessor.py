@@ -117,7 +117,7 @@ class TextPreprocessor:
 
         cleaned = html.unescape(text)
 
-        # Replace URLs, emails, and phones with standard semantic tokens
+        # Replace URLs, emails,
         cleaned = self.url_regex.sub(" [URL] ", cleaned)
         cleaned = self.email_regex.sub(" [EMAIL] ", cleaned)
         cleaned = self.phone_regex.sub(" [PHONE] ", cleaned)
