@@ -121,7 +121,6 @@ class TextPreprocessor:
         cleaned = self.phone_regex.sub(" [PHONE] ", cleaned)
         cleaned = self.currency_regex.sub(" [CURRENCY] ", cleaned)
 
-        # Lowercase
         cleaned = cleaned.lower()
 
         # Remove special characters keeping basic punctuation structure
