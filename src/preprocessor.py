@@ -126,7 +126,6 @@ class TextPreprocessor:
         # Remove special characters keeping basic punctuation structure
         cleaned = re.sub(r"[^a-z0-9\s\[\]]", " ", cleaned)
 
-        # Normalize whitespace
         tokens = cleaned.split()
 
         if remove_stopwords:
